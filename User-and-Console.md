@@ -14,4 +14,24 @@ If you then have a REBOL directory inside HOME, then
 
 If you now have a file named %console-skin.reb in your system/user/rebol directory, then that will be used for skinning the console.
 
+### Examples
+
+    >> get-env 'HOME
+    == "c:\users\Graham\rebol3"
+    
+    >> get-env 'HOMEPATH
+    == "\Users\Graham"
+    
+    >> system/user
+    == make object! [
+        [self: name email home rebol words]
+        [
+            name: _
+            email: _
+            home: %/c/users/Graham/rebol3/
+            rebol: %/c/users/Graham/rebol3/REBOL/
+            words: _
+        ]
+    ]
+    
 Read the [initial commit message](https://github.com/metaeducation/ren-c/pull/475) for more information and an example
