@@ -13,3 +13,5 @@ If you then have a REBOL directory inside HOME, then
     system/user/rebol will be a path eg. c:\windows\Users\Graham\rebol3\REBOL
 
 If you now have a file named %console-skin.reb in your system/user/rebol directory, then that will be used for skinning the console.
+
+Read the [initial commit message](https://github.com/metaeducation/ren-c/pull/475) for more information and an example
