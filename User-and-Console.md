@@ -34,4 +34,4 @@ If you now have a file named %console-skin.reb in your system/user/rebol directo
         ]
     ]
     
-Read the [initial commit message](https://github.com/metaeducation/ren-c/pull/475) for more information and an example
+Read the [proposal](https://gist.github.com/draegtun/f37e0c15afbe1ba1c66527299510a020) and the [initial commit message](https://github.com/metaeducation/ren-c/pull/475) for more information and an example
