@@ -346,7 +346,7 @@ The following scripts are run when found (and not suppressed) in the following o
 | `%console-skin.reb` | Console   | `system/options/resources`
 
 
-## List of PR's that implemented about changes.
+## List of PR's that implemented all these changes.
 
 * #508 - Command-line option improvements
 * #507 - Host-start --verbose changes
