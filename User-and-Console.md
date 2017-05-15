@@ -1,5 +1,3 @@
-# User and Console
-
 This documents the changes to User & Console experience in Ren/C branch of Rebol 3.
 
 ## Console
