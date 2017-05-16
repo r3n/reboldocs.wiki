@@ -15,7 +15,7 @@ This is Rebol's REPL (Read-Eval-Print-Loop). Simply running Rebol from command-l
     
     >>
 
-NB. At anytime can you enter `q` to quit console.
+NB. At anytime you can enter `q` to quit console.
 
 For more start-up information use `--about` option:
 
@@ -96,7 +96,7 @@ Now hopefully your Home & Resources show something similar?  If either above ret
 
 ### Home
 
-This will be your Home directory on your machine.  In Unix parlance this is where your `HOME` environment variable points to and usually is something like `/home/baz` or `/Users/baz`.
+This will be your Home directory on your machine.  In Unix parlance, this is where your `HOME` environment variable points to and usually is something like `/home/baz` or `/Users/baz`.
 
 If HOME environment variable is found and directory exists then `system/options/home` is set to it.  If not then it will be `_` (blank!)
 
@@ -112,7 +112,7 @@ The environment variables are checked in the following order:
 
 This is a directory where Rebol resources like modules, start-up scripts, console-skinning files, etc can be kept.
 
-By default its a directory found under **Home** (`system/options/home`) with following directory name dependant on platform:
+By default it's a directory found under **Home** (`system/options/home`) with following directory name dependant on platform:
 
 | Linux, MacOS, Unix | Windows    |
 | ------------------ | ---------- |
@@ -160,7 +160,7 @@ make console! [
 ]
 ```
 
-Now when starting `r3` with above skin you would see:
+Now when starting `r3` with the above skin you would see:
 
     Running from console-skin!
     Rebol 3 (Ren/C branch) [version: 2.102.0.2.5 build: 13-May-2017/18:49:15]
@@ -214,7 +214,7 @@ Because this happens within the console then these words are still available for
 
     >> :list-shortcuts
     
-above returned nothing because there is no LIST-SHORTCUT word.  So lets define it and see what happens...
+above returned nothing because there is no LIST-SHORTCUT word.  So let's define it and see what happens...
     
     >> list-shortcuts: 1
     == 1
