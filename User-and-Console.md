@@ -278,7 +278,7 @@ see space not needed after `\h`.  Now time to `quit`...
 
 `dialect-hook` is a console method which wraps the whole (multi-line) code block just before evaluation.  This can be used for parsing more complex patterns and for building console dialects.  Here's a skin file example again:
 
-TBD --- There is an example in PR #475 but I want to provide better example --- 
+TBD --- There is an example in [PR #475](https://github.com/metaeducation/ren-c/pull/475) but I want to provide better example --- 
 
 NB. Hooks concatenate this way:  Input-hook -> Shortcut -> Dialect-hook
 
