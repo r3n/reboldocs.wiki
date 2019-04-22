@@ -248,11 +248,12 @@ NB. Below describes the current implementation.  This may change slightly in nea
 
 #### Input hook
 
-`input-hook` is a console method which wraps each line of input entered.  By default (in `console!`) it does nothing (gets string and returns it as-is).  You can override it in console or, as in this example below, in `%console-skin.reb`:
+`input-hook` is a console method which obtains a line of input.  By default (in `console!`) it is equivalent to INPUT (gets string and returns it as-is).  You can override it in console or, as in this example below, in `%console-skin.reb`:
 
 ```rebol
 make console! [
-    input-hook: function [s] [
+    input-hook: function [] [
+        s: input
         parse s [
             ";q" end (s: "quit")
             | {\h} (change/part s {help } 2)
